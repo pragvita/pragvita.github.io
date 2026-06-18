@@ -1,24 +1,203 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Pragvita Academy</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pragvita Academy | Learn. Practice. Grow.</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, Arial, sans-serif;
+}
+
+body{
+background:#f4f7fb;
+color:#333;
+}
+
+header{
+background:linear-gradient(135deg,#0f172a,#2563eb);
+color:white;
+padding:80px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:3rem;
+margin-bottom:15px;
+}
+
+header p{
+font-size:1.2rem;
+opacity:0.95;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:12px 25px;
+background:white;
+color:#2563eb;
+text-decoration:none;
+font-weight:bold;
+border-radius:30px;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+.section{
+padding:70px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+font-size:2rem;
+color:#0f172a;
+}
+
+.courses{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#2563eb;
+}
+
+.about{
+text-align:center;
+font-size:1.1rem;
+line-height:1.8;
+max-width:900px;
+margin:auto;
+}
+
+.contact{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:60px 20px;
+}
+
+.contact a{
+color:#60a5fa;
+text-decoration:none;
+}
+
+footer{
+background:#020617;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
 </head>
 
 <body>
 
-<h1>Welcome to Pragvita Academy</h1>
-
-<h2>Courses Offered</h2>
-
-<ul>
-<li>PostgreSQL DBA</li>
-<li>SQL Server DBA</li>
-<li>Linux Administration</li>
-<li>AWS Cloud</li>
-<li>DevOps</li>
-</ul>
-
+<header>
+<h1>Pragvita Academy</h1>
 <p>Learn. Practice. Grow.</p>
+<p>PostgreSQL | SQL Server | Linux | AWS | DevOps</p>
+
+<a href="#courses" class="btn">Explore Courses</a>
+</header>
+
+<section class="section">
+<div class="container">
+
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+Pragvita Academy is dedicated to helping students and professionals build
+strong careers in Database Administration, Cloud Computing, Linux,
+DevOps, and Modern IT Infrastructure.
+</div>
+
+</div>
+</section>
+
+<section id="courses" class="section">
+<div class="container">
+
+<h2 class="section-title">Our Courses</h2>
+
+<div class="courses">
+
+<div class="card">
+<h3>PostgreSQL DBA</h3>
+<p>Backup, Recovery, Replication, Performance Tuning, HA & DR.</p>
+</div>
+
+<div class="card">
+<h3>SQL Server DBA</h3>
+<p>Installation, Administration, Migration, Always On, Performance.</p>
+</div>
+
+<div class="card">
+<h3>Linux Administration</h3>
+<p>RHEL, Shell Scripting, Security, Storage and Troubleshooting.</p>
+</div>
+
+<div class="card">
+<h3>AWS Cloud</h3>
+<p>EC2, S3, VPC, IAM, RDS and Cloud Architecture.</p>
+</div>
+
+<div class="card">
+<h3>DevOps</h3>
+<p>Git, Jenkins, Docker, Kubernetes and CI/CD Pipelines.</p>
+</div>
+
+<div class="card">
+<h3>Interview Preparation</h3>
+<p>Real-world scenarios, mock interviews and career guidance.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="contact">
+
+<h2>Contact Us</h2>
+
+<p>Email: info@pragvita.com</p>
+
+<p>WhatsApp: +91 XXXXXXXXXX</p>
+
+<p>YouTube: Pragvita Academy</p>
+
+</section>
+
+<footer>
+© 2026 Pragvita Academy | All Rights Reserved
+</footer>
 
 </body>
 </html>
